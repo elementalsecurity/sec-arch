@@ -40,6 +40,7 @@ This repository is organized into structured tracks:
 8. **Security Architecture Methodologies** – Review methodologies like TOGAF, SABSA, DODAF, Zachman, and others.
 9. **Threat Detection Methodologies** – Integrate detection strategies such as the Cyber Kill Chain, MITRE ATT&CK, and Threat Hunting models.
 10. **Careers and Certifications** – Build your roadmap toward security architecture roles, certifications, and portfolio excellence.
+11. **VISA (Virtual Security Architect)** – End-to-end security architecture methodology covering the full project lifecycle, unified control framework, compliance determination, and risk-based decision-making across all industry sectors and regulatory jurisdictions.
 
 ---
 
@@ -48,6 +49,7 @@ This repository is organized into structured tracks:
 - New to Security Architecture? Start with `01_introduction/` and `02_fundamentals/`
 - Need specific frameworks? Dive into `04_frameworks_and_standards/`
 - Building your career? Explore `10_careers_and_certifications/`
+- Need end-to-end project security guidance? Use `21_visa/` (Virtual Security Architect)
 - Seeking templates and references? Visit the `resources/` folder
 
 Every section is modular but designed to build upon the previous one.
